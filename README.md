@@ -1,5 +1,7 @@
 # FSO.Archive
 
+![Sunrise Crater](./preview.png)
+
 This repository is used to track versions of the Sunrise Crater Archive data, usable with [FreeSO.](https://github.com/riperiperi/FreeSO)
 
 The Sunrise Crater Archive contains the data from the Official FreeSO Server as of "The Save Date" (December 6th 2024), with a few notable changes:
